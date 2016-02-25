@@ -13,5 +13,5 @@ The [JSON Api](http://jsonapi.org) is a standard way to format the JSON that is 
 The aims (largely set out by Jacek Gorgoń) are to create a library that does not get in the way of creating ASP.NET applications. A developer only needs to build models and controllers as they have always done and then provide the smallest amount of configuration to produce JSONApi compliant output.
 
 ## Pages
-* [Using the NJsonApi]
-* [Missing features of JSON Api]
+* Using the NJsonApi
+* Missing features of JSON Api
