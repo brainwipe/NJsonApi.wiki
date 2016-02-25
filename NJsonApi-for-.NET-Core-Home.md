@@ -2,7 +2,7 @@ Welcome to the NJsonApi .NET Core fork. NJsonApi is a DNX/.NET Core server imple
 
 ## State of this fork
 
-This fork produces JSON Api 1.0 compliant output but does not implement all of the features.
+This fork produces JSON Api 1.0 compliant output but does not implement all of the features. Check the issues for missing features.
 
 ## What is JSONApi
 
